@@ -14,7 +14,9 @@ a.k.a. Jamie, [@theeluwin](https://twitter.com/theeluwin)
 
 🔗 &nbsp; [CV](https://theeluwin.github.io/pdfs/CV.pdf)
 
-🔗 &nbsp; [Blog](https://theeluwin.github.io)
+🔗 &nbsp; [Blog](https://theeluwin.github.io/)
+
+🔗 &nbsp; [Labsite](https://dku-irdm.github.io/)
 
 🔗 &nbsp; [YouTube](https://www.youtube.com/@theeluwin)
 
